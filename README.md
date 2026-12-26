@@ -1,4 +1,4 @@
-# Day 72 — InvoiceDuplicate Finder: Duplicate Invoice Risk & Pairwise Similarity Engine (ONNX CPU)
+﻿# Day 72 — InvoiceDuplicate Finder: Duplicate Invoice Risk & Pairwise Similarity Engine (ONNX CPU)
 
 > **100 Days of Projects (Day 72/100)** · **Repository:** `https://github.com/MENSTRUE/invoice-duplicate-finder`  
 > **Dokumentasi Lengkap:** [Bahasa Indonesia (`docs/id/`)](docs/id/README.md) · [English (`docs/en/`)](docs/en/README.md)
@@ -82,7 +82,7 @@ Dataset mentah **tidak disimpan** di dalam repository Git ini sesuai standar keb
 | :--- | :--- | :--- | :--- | ---: |
 | `uci_online_retail_1_invoices.csv` | **Korpus Utama 1** (Diagregasi ke level invoice) | [UCI Machine Learning Repository: Online Retail (ID 352)](https://archive.ics.uci.edu/dataset/352/online+retail) | **CC BY 4.0** | 60.000 |
 | `uci_online_retail_2_invoices.csv` | **Korpus Utama 2** (Diagregasi ke level invoice) | [UCI Machine Learning Repository: Online Retail II (ID 502)](https://archive.ics.uci.edu/dataset/502/online+retail+ii) | **CC BY 4.0** | 60.000 |
-| `dataset_sources.txt` | Catatan sumber hulu | Direktori Kaggle `/kaggle/input/datasets/wafabila/day-72-dataset/day72_invoiceduplicate_finder` | Mengikuti sumber hulu | — |
+| `dataset_sources.txt` | Catatan sumber hulu | [Kaggle Dataset: wafabila/day-72-dataset](https://www.kaggle.com/datasets/wafabila/day-72-dataset) | Mengikuti sumber hulu | — |
 
 ### Pembersihan, Agregasi & Zero-Leakage Invoice-Level Split
 * **Agregasi Invoice:** `line_amount = Quantity * Price` diagregasi per `(invoice_no, entity_id)`, *credit notes*/pembatalan (`C*`) dan nilai `<= 0` dibuang, lalu dideduplikasi berdasarkan `invoice_key` → menghasilkan **`4.282` invoice unik**.

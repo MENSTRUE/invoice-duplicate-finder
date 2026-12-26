@@ -1,4 +1,4 @@
-# Dataset Provenance & Dataset Card
+﻿# Dataset Provenance & Dataset Card
 
 ## Verified Upstream Sources
 1. **`uci_online_retail_1_invoices.csv`:**
@@ -11,4 +11,4 @@
    * **License:** **CC BY 4.0**.
 
 ## Re-acquisition & Aggregation
-Download both datasets from UCI above and place them in `/kaggle/input/datasets/wafabila/day-72-dataset/day72_invoiceduplicate_finder` (or local `day72_invoiceduplicate_finder/`). The notebook aggregates line items into `4,282` unique invoices after dropping credit notes (`C*`) and non-positive amounts.
+Download both datasets from UCI above and place them in [Kaggle Dataset (`wafabila/day-72-dataset`)](https://www.kaggle.com/datasets/wafabila/day-72-dataset) (or local `day72_invoiceduplicate_finder/`). The notebook aggregates line items into `4,282` unique invoices after dropping credit notes (`C*`) and non-positive amounts.

@@ -1,4 +1,4 @@
-# Dataset Provenance & Dataset Card
+﻿# Dataset Provenance & Dataset Card
 
 ## Sumber Hulu Asli (100% Terverifikasi)
 1. **`uci_online_retail_1_invoices.csv`:**
@@ -11,4 +11,4 @@
    * **Lisensi:** **CC BY 4.0**.
 
 ## Agregasi & Cara Memperoleh Kembali
-Kedua dataset dapat diunduh ulang langsung dari tautan UCI di atas, lalu diletakkan di `/kaggle/input/datasets/wafabila/day-72-dataset/day72_invoiceduplicate_finder` (atau folder lokal `day72_invoiceduplicate_finder/`). Notebook secara otomatis mengagregasi line-item menjadi `4.282` invoice unik dengan membuang *credit note* (`C*`) dan nilai `<= 0`.
+Kedua dataset dapat diunduh ulang langsung dari tautan UCI di atas, lalu diletakkan di [Kaggle Dataset (`wafabila/day-72-dataset`)](https://www.kaggle.com/datasets/wafabila/day-72-dataset) (atau folder lokal `day72_invoiceduplicate_finder/`). Notebook secara otomatis mengagregasi line-item menjadi `4.282` invoice unik dengan membuang *credit note* (`C*`) dan nilai `<= 0`.
