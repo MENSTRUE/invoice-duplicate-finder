@@ -1,0 +1,5 @@
+flowchart LR
+  A[CSV Invoices] --> B[Blocking & Candidate Pair Generator]
+  B --> C[10 Pairwise Similarity & Rule Features + StandardScaler]
+  C --> D[ONNX Runtime CPU: invoice_duplicate_finder.onnx]
+  D --> E[Flagged Duplicate Risk Pairs + CSV/JSON Report]

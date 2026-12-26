@@ -1,0 +1,35 @@
+{
+  "data_dir": "/kaggle/input/datasets/wafabila/day-72-dataset/day72_invoiceduplicate_finder",
+  "files": [
+    {
+      "file": "uci_online_retail_1_invoices.csv",
+      "size_bytes": 5344000,
+      "rows": 60000,
+      "columns": [
+        "InvoiceNo",
+        "StockCode",
+        "Description",
+        "Quantity",
+        "InvoiceDate",
+        "UnitPrice",
+        "CustomerID",
+        "Country"
+      ]
+    },
+    {
+      "file": "uci_online_retail_2_invoices.csv",
+      "size_bytes": 5388722,
+      "rows": 60000,
+      "columns": [
+        "Invoice",
+        "StockCode",
+        "Description",
+        "Quantity",
+        "InvoiceDate",
+        "Price",
+        "Customer ID",
+        "Country"
+      ]
+    }
+  ]
+}

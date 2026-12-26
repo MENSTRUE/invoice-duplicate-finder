@@ -1,0 +1,16 @@
+{
+  "split_strategy": "Invoice-level disjoint split (70/15/15) BEFORE pairwise generation",
+  "raw_invoice_rows": 4282,
+  "clean_unique_invoices": {
+    "train": 2997,
+    "val": 642,
+    "test": 643
+  },
+  "pair_counts": {
+    "train": 8991,
+    "val": 1926,
+    "test": 1929
+  },
+  "cross_split_invoice_overlap": 0,
+  "verified_disjoint": true
+}

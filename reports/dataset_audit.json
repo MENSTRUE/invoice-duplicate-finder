@@ -1,0 +1,20 @@
+{
+  "total_clean_unique_invoices": 4282,
+  "total_pairs": 12846,
+  "classes": [
+    "non_duplicate",
+    "duplicate_risk"
+  ],
+  "feature_names": [
+    "amount_abs_diff",
+    "amount_rel_diff",
+    "amount_exact_match",
+    "same_entity",
+    "days_diff",
+    "inv_no_sim",
+    "inv_no_prefix_match",
+    "item_count_diff",
+    "same_country",
+    "rule_risk_score"
+  ]
+}

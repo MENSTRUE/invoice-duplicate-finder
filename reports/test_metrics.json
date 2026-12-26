@@ -1,0 +1,31 @@
+{
+  "champion_model": "rf_classifier",
+  "n_test_pairs": 1929,
+  "test_metrics": {
+    "f1": 1.0,
+    "pr_auc": 1.0,
+    "roc_auc": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "balanced_acc": 1.0,
+    "accuracy": 1.0
+  },
+  "f1_ci95": [
+    1.0,
+    1.0
+  ],
+  "confusion_matrix": [
+    [
+      1286,
+      0
+    ],
+    [
+      0,
+      643
+    ]
+  ],
+  "classes": [
+    "non_duplicate",
+    "duplicate_risk"
+  ]
+}

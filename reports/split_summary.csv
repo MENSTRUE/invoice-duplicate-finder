@@ -1,0 +1,4 @@
+split,n_invoices,n_pairs,pos_duplicates,neg_non_duplicates
+train,2997,8991,2997,5994
+val,642,1926,642,1284
+test,643,1929,643,1286

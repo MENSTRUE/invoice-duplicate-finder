@@ -1,0 +1,8 @@
+{
+  "selection_metric": "f1",
+  "tie_breaker": "pr_auc",
+  "champion_model": "rf_classifier",
+  "val_f1": 1.0,
+  "val_pr_auc": 1.0,
+  "val_roc_auc": 1.0
+}
